@@ -1,2 +1,2 @@
 Welcome to the UpdatedCalculator wiki!
-![](https://imgur.com/a/Pi8iJ36)`
+![]([Imgur](https://i.imgur.com/LK7bshx.png))
